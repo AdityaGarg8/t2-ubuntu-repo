@@ -299,6 +299,18 @@ SHA256: 63e8026450b949bba316f308257ed666e685ebe343b5ed2f86e224c98824b529
 Description: Apple File System driver for Linux
 
 Package: apfs-dkms
+Version: 0.3.22-17
+Architecture: all
+Maintainer: Aditya Garg
+Depends: dkms
+Filename: ./apfs-dkms_0.3.22-17_all.deb
+Size: 152554
+MD5sum: de835a22f93fb170f26eb05790c8a517
+SHA1: b88e254c4857f31351625181022fd08aecf007aa
+SHA256: 7e97fc87a95d954cbc2ef46c0b4494f3123d3fe0a9d18b3b5a30bd5f6ae1e5be
+Description: Apple File System driver for Linux
+
+Package: apfs-dkms
 Version: 0.3.22-2
 Architecture: all
 Maintainer: Aditya Garg
